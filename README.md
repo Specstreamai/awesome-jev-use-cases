@@ -227,6 +227,7 @@ Every tracked demo, grouped by what it does and ranked by likes inside each grou
 - [A visual reference finder](https://x.com/albicodes/status/2100720936852857271) by [@albicodes](https://x.com/albicodes), 654 likes.
 - [A local Jev](https://x.com/wmoto_ai/status/2100454049359577516) by [@wmoto_ai](https://x.com/wmoto_ai), 387 likes.
 - [Which outreach signals book demos](https://x.com/pierreeliottlal/status/2100912453999587657) by [@pierreeliottlal](https://x.com/pierreeliottlal), 113 likes.
+- [SpecStream](https://specstream.ai): Live web data engine for AI agents with cited search, extraction, and 173 MCP tools.
 
 ### Trading and markets
 
